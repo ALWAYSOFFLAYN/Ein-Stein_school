@@ -1,0 +1,72 @@
+part 1 | platform : letsdefend hackthebox 
+===
+
+#1 wargames Natas
+
+02.02 Junior Cybersecurity Analyst (CJCA)
+
+#2 Introduction to Information Security
+
+#3 Introduction to Networking
+
+#4 Network Foundations
+
+#5 Linux Fundamentals
+
+#6 Windows Fundamentals
+
+#7 Web Requests
+
+#8 Introduction to Web Applications
+
+#9 Introduction to Penetration Testing
+
+#10 Pentest in a Nutshell
+
+#11 Using the Metasploit Framework
+
+#12 Intro to Network Traffic Analysis
+
+02.03 LetsDefend
+
+#13 SOC Fundamentals 1
+
+#14 SOC Fundamentals 2
+
+#15 Network Fundamentals 1
+
+#16 Network Fundamentals 2
+
+#17 Network Fundamentals 3
+
+#18 Windows Fundamentals 1
+
+#19 Windows Fundamentals 2
+
+#20 Windows Fundamentals 3
+
+#21 SIEM 101 1
+
+#22 SIEM 101 2
+
+#23 Phishing Email Analysis
+
+#24 Detecting Web Attacks
+
+#25 Malware Analysis Fundamentals
+
+#26 Splunk 1
+
+#27 Splunk 2
+
+
+part 2 | platform : osint_dojo 
+===
+
+#27 - #30 osint and techniques
+
+
+part 3 | platform : hacksplaining (securecoding)
+===
+
+#30 - #35 secure coding

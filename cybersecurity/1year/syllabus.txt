@@ -1,0 +1,82 @@
+part 1 | platform : tryhackme
+===
+
+01.01 Pre - Foundation
+
+#1 Introduction to Cyber Security
+Understand what is offensive and defensive security, and learn about careers available in cyber.
+
+#2 Computer Fundamentals
+Before you can secure technology, you need to understand how it works. 
+We'll explore what's inside a computer, from hardware basics to the types of it.
+
+#3 Operating Systems Basics
+We'll learn the fundamentals of OS and how users interact with 
+Windows and Linux through GUI and CLI.
+
+#4 Software Basics
+Now we'll explore how computers handle data behind the scenes.
+
+#5 Network Fundamentals
+Learn the core concepts of how computers communicate with each other 
+and types of network weaknesses.
+
+#6 How The Web Works
+We'll understand the underlying functions of the world wide web and what makes it work.
+
+#7 Attacks and Defenses
+Learn how attackers and defenders think.
+
+01.02 Foundation
+
+#8 Search Skills
+Here strarts the cores of OSINT
+
+#9 Networking
+We'll learn about the OSI model and TCP/IP networking layers and 
+explore the different plaintext and popular secure networking protocols.
+
+#10 Cryptography
+we'll explore symmetric and asymmetric encryption algorithms, hashing algorithms in everyday systems.
+
+#11 Exploitation Basics
+Metasploit framework and practice.
+
+#12 Offensive Security Tooling
+Burp, hydra, gobuster, sqlmap.
+
+#13 Defensive Security Tooling 1
+SOC, DFIR, logs, firewall, SIEM, IDS.
+
+#14 Defensive Security Tooling 2
+CyberChef, CAPA, REMnux, and FlareVM.
+
+
+part 2 | platform : overthewire portswigger
+===
+
+#15 wargames Bandit
+
+#16 Server-side vulnerabilities
+
+#17 SQL injection
+
+#18 Path traversal
+
+#19 Clickjacking (UI redressing)
+
+#20 File upload vulnerabilities
+
+
+part 3 | platform : tryhackme (2 groups, on choice )
+===
+
+Red Team group1
+#21 - #30 theory
+#31 - #35 practice
+
+or 
+
+Blue Team group2
+#21 - #30 theory
+#31 - #35 practice
